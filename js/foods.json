@@ -48,6 +48,13 @@
         "preparationTime": "15-20 mins"
       },
       {
+        "name": "Salad",
+        "price": 4.25,
+        "image": "img/salad.webp",
+        "rating": 4.6,
+        "preparationTime": "5-10 mins"
+      },
+      {
         "name": "Fish",
         "price": 15.5,
         "image": "img/fish.webp",

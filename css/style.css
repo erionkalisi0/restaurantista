@@ -664,3 +664,593 @@ box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 .footer-links a:hover{
     color: var(--primary-color);
 }
+
+
+
+/* =========================================
+   RESPONSIVE DESIGN - HOMEPAGE
+========================================= */
+
+/* Large laptops and small desktops */
+@media screen and (max-width: 1200px) {
+
+    .hero {
+        padding: 60px;
+        gap: 30px;
+    }
+
+    .hero .hero-content {
+        width: 55%;
+    }
+
+    .hero-image {
+        width: 45%;
+    }
+
+    .hero-image .hero-main-image {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .hero .hero-content-title {
+        font-size: clamp(38px, 4vw, 60px);
+    }
+
+    .order-info-total {
+        font-size: 30px !important;
+    }
+
+    .order-info-buttons {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .food-carousel {
+        gap: 12px;
+    }
+
+    .email-content img {
+        width: 45%;
+    }
+}
+
+/* Tablets and small laptops */
+@media screen and (max-width: 992px) {
+
+    .navbar {
+        height: 80px;
+        padding: 0 25px;
+    }
+
+    .navbar-logo a {
+        font-size: 45px;
+    }
+
+    .navbar-menu {
+        gap: 20px;
+    }
+
+    .navbar-menu li a {
+        font-size: 20px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 650px;
+        padding: 60px 35px;
+    }
+
+    .hero .hero-content-title {
+        font-size: 42px;
+    }
+
+    .hero-image .hero-main-image {
+        max-width: 100%;
+    }
+
+    .hero-image .food-details {
+        width: 280px;
+        height: 200px;
+    }
+
+    .order-info-buttons .quantity-selector {
+        width: 140px;
+        height: 55px;
+    }
+
+    .order-info-buttons .add-to-cart {
+        width: 210px;
+        height: 60px;
+        font-size: 18px;
+    }
+
+    .order-info-buttons .add-to-cart .cart-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .food-carousel .food-items {
+        width: 220px;
+        gap: 10px;
+    }
+
+    .order-step-title {
+        font-size: 65px;
+    }
+
+    .cta-content {
+        padding: 40px;
+    }
+
+    .cta-description {
+        font-size: 22px;
+    }
+
+    .contact-section {
+        padding: 50px 30px;
+        gap: 30px;
+    }
+
+    .map-container {
+        max-width: 65%;
+    }
+
+    .email-content {
+        max-width: 100%;
+    }
+
+    .email-content img {
+        width: 45%;
+    }
+}
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        height: 75px;
+        padding: 0 20px;
+    }
+
+    .navbar-logo a {
+        font-size: 38px;
+    }
+
+    .navbar-menu {
+        gap: 15px;
+    }
+
+    .navbar-menu li a {
+        font-size: 17px;
+    }
+
+    /* Hero */
+
+    .hero {
+        flex-direction: column;
+        height: auto;
+        padding: 50px 25px;
+        gap: 50px;
+        text-align: center;
+    }
+
+    .hero .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero .hero-content {
+        align-items: center;
+    }
+
+    .hero .hero-content-title {
+        font-size: clamp(35px, 7vw, 48px);
+    }
+
+    .hero .hero-content p {
+        max-width: 550px;
+    }
+
+    .order-info {
+        width: 100%;
+    }
+
+    .order-info-total {
+        font-size: 28px !important;
+    }
+
+    .order-info-buttons {
+        justify-content: center;
+    }
+
+    .food-carousel {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-image .hero-main-image {
+        width: 80%;
+        max-width: 400px;
+        height: auto;
+    }
+
+    .hero-image .food-details {
+        margin-top: -100px;
+    }
+
+    .hero-bg {
+        display: none;
+    }
+
+    /* Order Steps */
+
+    .order-steps {
+        padding: 60px 20px;
+    }
+
+    .order-steps-container {
+        gap: 20px;
+    }
+
+    .order-step {
+        flex: 1 1 250px;
+    }
+
+    .order-step-title {
+        font-size: 55px;
+    }
+
+    /* CTA */
+
+    .cta-content {
+        padding: 35px 25px;
+    }
+
+    .cta-description {
+        font-size: 19px;
+    }
+
+    /* Statistics */
+
+    .statistics-section {
+        padding: 50px 20px 70px;
+    }
+
+    .stat-item {
+        flex: 1 1 40%;
+    }
+
+    .stat-value {
+        font-size: 55px;
+    }
+
+    .stat-description {
+        font-size: 18px;
+    }
+
+    /* About */
+
+    .about-us-container {
+        max-width: 95%;
+    }
+
+    /* Contact */
+
+    .contact-section {
+        flex-direction: column;
+        padding: 45px 20px;
+        text-align: center;
+    }
+
+    .contact-info {
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .map-container {
+        width: 100%;
+        max-width: 100%;
+        height: 300px;
+    }
+
+    /* Video */
+
+    .video-section iframe {
+        width: 100%;
+    }
+
+    /* Email */
+
+    .email-content {
+        flex-direction: column;
+    }
+
+    .email-content img {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .email-form {
+        width: 100%;
+    }
+
+    /* Footer */
+
+    .footer-section {
+        padding: 30px 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+
+    .navbar {
+        height: 65px;
+        padding: 0 15px;
+    }
+
+    .navbar-logo a {
+        font-size: 30px;
+    }
+
+    .navbar-menu {
+        gap: 12px;
+    }
+
+    .navbar-menu li a {
+        font-size: 15px;
+    }
+
+    #cart-badge {
+        width: 17px;
+        height: 17px;
+        font-size: 10px;
+    }
+
+    /* Hero */
+
+    .hero {
+        padding: 40px 15px;
+        gap: 35px;
+    }
+
+    .hero .hero-content-title {
+        font-size: 34px;
+    }
+
+    .hero .hero-content p {
+        font-size: 14px;
+    }
+
+    .order-info-total {
+        font-size: 23px !important;
+    }
+
+    .order-info-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .order-info-buttons .quantity-selector {
+        width: 150px;
+        height: 50px;
+        font-size: 25px;
+    }
+
+    .order-info-buttons .add-to-cart {
+        width: 220px;
+        height: 58px;
+    }
+
+    .food-carousel {
+        gap: 5px;
+    }
+
+    .food-carousel button {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .food-carousel .food-items {
+        width: 210px;
+        gap: 8px;
+    }
+
+    .food-carousel .food-items .food-item {
+        min-width: 85px;
+    }
+
+    .hero-image .hero-main-image {
+        width: 95%;
+    }
+
+    .hero-image .food-details {
+        width: 250px;
+        height: 170px;
+        margin-top: -75px;
+    }
+
+    /* General sections */
+
+    .primary-title {
+        font-size: 32px;
+    }
+
+    .order-steps {
+        padding: 45px 15px;
+    }
+
+    .order-step {
+        flex: 1 1 100%;
+    }
+
+    .order-step-title {
+        font-size: 50px;
+    }
+
+    .cta-section {
+        padding: 45px 15px;
+        background-attachment: scroll;
+    }
+
+    .cta-content {
+        padding: 30px 18px;
+    }
+
+    .cta-description {
+        font-size: 16px;
+    }
+
+    .cta-button {
+        padding: 12px 35px;
+        font-size: 16px;
+    }
+
+    /* Statistics */
+
+    .statistics-section {
+        padding: 40px 15px;
+    }
+
+    .stat-item {
+        flex: 1 1 40%;
+    }
+
+    .stat-value {
+        font-size: 40px;
+    }
+
+    .stat-description {
+        font-size: 14px;
+    }
+
+    /* Subscribe */
+
+    .subscribe-section {
+        padding: 40px 15px;
+    }
+
+    .subscribe-checkbox {
+        font-size: 16px;
+    }
+
+    .subscribe-form-inline {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .subscribe-input,
+    .subscribe-button {
+        width: 100%;
+        min-height: 45px;
+    }
+
+    /* Contact */
+
+    .contact-section {
+        padding: 35px 15px;
+    }
+
+    .map-container {
+        height: 250px;
+    }
+
+    /* Video */
+
+    .video-section {
+        padding: 40px 15px;
+    }
+
+    .video-description {
+        font-size: 14px;
+    }
+
+    /* Email */
+
+    .email-section {
+        padding: 40px 15px;
+    }
+
+    .email-content img {
+        width: 100%;
+    }
+
+    .email-form input {
+        min-height: 40px;
+    }
+
+    .email-form textarea {
+        min-height: 100px;
+    }
+
+    /* Footer */
+
+    .footer-section {
+        padding: 30px 15px;
+    }
+
+    .footer-left h1 {
+        font-size: 45px;
+    }
+
+    .footer-left h2 {
+        font-size: 18px;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .footer-links a {
+        margin: 0;
+        font-size: 12px;
+    }
+}
+
+/* Very small phones */
+@media screen and (max-width: 360px) {
+
+    .navbar {
+        padding: 0 10px;
+    }
+
+    .navbar-logo a {
+        font-size: 26px;
+    }
+
+    .navbar-menu li a {
+        font-size: 13px;
+    }
+
+    .hero .hero-content-title {
+        font-size: 29px;
+    }
+
+    .food-carousel .food-items {
+        width: 175px;
+    }
+
+    .food-carousel .food-items .food-item {
+        min-width: 75px;
+    }
+
+    .primary-title {
+        font-size: 28px;
+    }
+
+    .stat-value {
+        font-size: 34px;
+    }
+}
+
+
